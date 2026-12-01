@@ -1,0 +1,21 @@
+{
+  "name": "claude-session-plan",
+  "private": true,
+  "description": "A Claude Code mod that shows the chat's task list in a side pane, opened with /todo.",
+  "version": "0.1.0",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aristide1997/claude-session-plan.git"
+  },
+  "scripts": {
+    "check": "node --check core/plan.mjs && node --check core/settings.mjs && node --check core/transcript.mjs",
+    "test": "node --test \"test/**/*.test.js\"",
+    "test:mod": "claude plugin test .",
+    "e2e": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.1",
+    "@vscode/test-electron": "3.1.0"
+  }
+}

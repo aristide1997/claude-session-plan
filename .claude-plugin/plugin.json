@@ -1,0 +1,11 @@
+{
+  "name": "session-plan",
+  "version": "0.1.0",
+  "description": "Shows the chat's task checklist in a side pane. Run /todo to open or close it.",
+  "types": "./types/index.d.ts",
+  "author": {
+    "name": "Aristide Fumagalli"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/aristide1997/claude-session-plan"
+}

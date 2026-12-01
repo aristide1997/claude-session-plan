@@ -1,0 +1,13 @@
+{
+  "name": "session-plan",
+  "owner": {
+    "name": "Aristide Fumagalli"
+  },
+  "plugins": [
+    {
+      "name": "session-plan",
+      "source": "./"
+    }
+  ],
+  "description": "Session Plan: the chat's task checklist in a side pane."
+}
